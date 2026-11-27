@@ -18,6 +18,7 @@ portfolio-site/
 ├─ process.html        設計流程
 ├─ carwash.html        案例：OpenHub 洗車中台
 ├─ itraq.html          案例：iTRAQ 車隊管理系統
+├─ changelog.html      版本紀錄（內部參考用，網站導覽列沒有連到這頁）
 ├─ css/site.css        全站樣式（設計變數、互動、所有 class）
 ├─ js/site.js          共用的導覽列與頁尾
 ├─ assets/images/      所有圖片
@@ -27,6 +28,10 @@ portfolio-site/
 ## 履歷
 
 首頁「下載履歷」和關於我「下載完整履歷」都連到 `assets/resume.pdf`。要更新履歷時，用同樣的檔名覆蓋這個檔案即可。
+
+## 版本紀錄
+
+目前版本：v1.11（2026.11.27）。每一版的修改內容可以打開 `changelog.html` 查看。
 
 ## 修改時的提示
 
@@ -38,7 +43,7 @@ portfolio-site/
 
 五個頁面的導覽列和頁尾都由 `js/site.js` 產生。要增減選單項目，改檔案開頭的 `WORKS`（我的作品下拉選單）和 `LINKS`（其他連結）兩個陣列。目前頁面會自動以粗體標示。
 
-案例頁如果想把左上角的圓點換成專案圖示，在該頁的 `<body>` 加上 `data-brand-icon="圖片路徑"`（`carwash.html` 已經這樣做）。
+如果想把某頁左上角的圓點換成專案圖示，在該頁的 `<body>` 加上 `data-brand-icon="圖片路徑"`（目前所有頁面都用圓點）。
 
 ### 改版面樣式
 
@@ -60,4 +65,4 @@ portfolio-site/
 ## 已知限制
 
 - 版面是以桌機寬度設計的。有幾個標題和圖片設了固定寬度，手機寬度下會出現左右捲動，上線前建議再做一次響應式調整。
-- `design-system/` 六頁仍保留行內樣式（它們是規格文件，不是網站頁面）。
+- `design-system/` 六頁與 `changelog.html` 仍保留行內樣式（它們是內部文件，不是網站頁面）。

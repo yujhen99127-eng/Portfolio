@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本紀錄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div style="width: 100%; min-height: 100vh; background: #FAFAF8; color: #16181D; font-family: Inter, 'Noto Sans TC', system-ui, sans-serif; font-size: 16px; line-height: 1.7">
+<div style="max-width: 1040px; margin: 0 auto; padding: 96px 24px 120px">
+
+<!-- 標題 -->
+<header style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; padding-bottom: 40px; border-bottom: 1px solid #E4E4DF">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A6E77" data-ln="eyebrow">Changelog</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', 'Noto Sans TC', sans-serif; font-weight: 600; font-size: 48px; line-height: 1.2; letter-spacing: -0.02em">作品集版本紀錄</h1>
+<p style="margin: 0; max-width: 620px; font-size: 17px; color: #4A4E57">記錄作品集網站每一次的內容與設計調整，方便回頭對照、也能在投遞前確認目前的版本。</p>
+</div>
+<div style="display: flex; gap: 12px">
+<div style="padding: 16px 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 2px; min-width: 120px">
+<span style="font-size: 13px; color: #6A6E77">目前版本</span>
+<strong style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600; color: #2F5BEA">v1.11</strong>
+</div>
+<div style="padding: 16px 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 2px; min-width: 120px">
+<span style="font-size: 13px; color: #6A6E77">最後更新</span>
+<strong style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600">11.27</strong>
+</div>
+</div>
+</header>
+
+<!-- 圖例 -->
+<div style="display: flex; flex-wrap: wrap; gap: 16px; padding: 24px 0 8px; font-size: 13px; color: #5B5F68">
+
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="padding: 2px 10px; border-radius: 999px; font-weight: 500; background: #E0E6FB; color: #1D3A9C">新增</span>新內容或功能</span>
+
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="padding: 2px 10px; border-radius: 999px; font-weight: 500; background: #F4F4F0; color: #3E424B">調整</span>修改既有內容</span>
+
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="padding: 2px 10px; border-radius: 999px; font-weight: 500; background: #FBE9E4; color: #9A3A1F">移除</span>刪除區塊</span>
+
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="padding: 2px 10px; border-radius: 999px; font-weight: 500; background: #E4F3EC; color: #1F6B52">輸出</span>檔案與交付</span>
+
+</div>
+
+<!-- 時間軸 -->
+<ol style="margin: 0; padding: 0; list-style: none">
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #2F5BEA">v1.11</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.27</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #2F5BEA; border: 2px solid #2F5BEA; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #C2CEF7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">重新打包 VS Code 網站包</h2>
+
+<span style="font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: #2F5BEA; color: #FFFFFF">最新</span>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">把畫布上的最新內容同步到網站包，並加入版本紀錄頁。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">VS Code 網站包</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M04 設計流程</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M02-01 洗車中台</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E4F3EC; color: #1F6B52">輸出</span>
+<span>網站包同步最新內容：新版履歷、重繪的架構圖、金流進度文字</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>設計流程：精簡工作坊介紹文字，AI 協作段落加寬</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>洗車中台：架構圖說明改為靠左、與圖片同寬</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>網站包加入 changelog.html，可直接開啟查看版本紀錄</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>洗車中台導覽列左上角的圖示改回圓點，與其他頁面一致</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.10</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.27</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">洗車中台金流進度</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">更新洗車中台的金流模組進度。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M02-01 洗車中台</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>架構圖說明與下一步：金流模組已動工，串接第三方綠界支付</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>重繪服務架構圖，金流模組改為與維運中台一致的實心藍色</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.9</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.27</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">更新履歷 PDF</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">下載履歷改為最新版本的履歷檔案。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M01 首頁</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M03 關於我</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">VS Code 網站包</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>首頁「下載履歷」與關於我「下載完整履歷」改連到新版履歷 PDF</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E4F3EC; color: #1F6B52">輸出</span>
+<span>網站包的 assets/resume.pdf 換成新版，並重新打包 portfolio-site.zip</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.8</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.27</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">新增版本紀錄頁</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">在畫布新增版本紀錄，整理作品集至今的修改。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M05 版本紀錄</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>M05 版本紀錄頁：以時間軸記錄每個版本的新增、調整、移除與輸出</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.7</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">補上履歷 PDF</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">「下載履歷」按鈕不再是佔位連結，可直接下載履歷。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M01 首頁</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M03 關於我</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">VS Code 網站包</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>首頁「下載履歷」與關於我「下載完整履歷」連到履歷 PDF，下載檔名為 Yu-Jhen-Chen-Resume.pdf</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E4F3EC; color: #1F6B52">輸出</span>
+<span>網站包加入 assets/resume.pdf，並重新打包 portfolio-site.zip</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.6</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12–16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">打包成可在 VS Code 開啟的網站</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">把畫布上的頁面輸出成獨立的靜態網站，並整理程式碼方便後續維護。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">全站</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">設計系統</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E4F3EC; color: #1F6B52">輸出</span>
+<span>五個頁面輸出為 HTML，圖片整理到 assets/images，附 README 與 Live Server 設定</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>行內樣式整理成 class，色彩與字體改用 CSS 變數</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>導覽列與頁尾改為共用（js/site.js），只要改一個地方</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>設計系統六頁輸出為網站，示範元件以原生 JavaScript 可實際點擊</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.5</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12–16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">互動與視覺點綴</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">讓可點擊的元素有明確回饋，並加入線條作為整體視覺的一致元素。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">全站</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">DS-06 微互動</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>按鈕、卡片、連結的 Hover 狀態：淡藍底色與藍色外框</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>線條點綴：標題前短線、章節編號延伸線、聯絡區直線、Hero 同心圓弧</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>導覽列改為「我的作品」下拉選單，展開 iTRAQ 車隊管理系統、OpenHub 洗車中台；套用到所有頁面</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>設計系統新增 DS-06 微互動 Motion，8 種可操作的元件示範</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.4</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12–16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">首頁與關於我</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">補上個人照片與公司標誌，並整併首頁重複的自我介紹。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M01 首頁</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M03 關於我</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>關於我放入個人照片（原始比例）</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>工作經歷補上「擁有 6 年相關工作經驗」</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>替換興聯、資拓宏宇、來享享的公司標誌</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #FBE9E4; color: #9A3A1F">移除</span>
+<span>首頁 About 區塊，九宮格照片移到 Hero 右側</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>Hero 改為左文右圖的兩欄版面</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.3</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12–16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">設計流程與工作坊實例</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">以一場工作坊示範完整流程，並統一圖表風格。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M04 設計流程</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>「流程實例」工作坊的五個步驟</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>工作坊現場照片、Wireframe 與 UI 產出</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>人物誌、使用者旅程地圖、影響×投入矩陣以 HTML 重繪，統一風格並移除原檔標記</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>旅程地圖的情緒節點以折線連起來</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #FBE9E4; color: #9A3A1F">移除</span>
+<span>各階段的示意圖片與重複的階段細節區塊，重點併入流程總覽</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>工作坊區塊改白底，與上下區塊以背景色區分</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.2</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12–16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">iTRAQ 車隊管理系統案例</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">從專案簡報整理研究與設計重點，補強個人貢獻。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M02-02 iTRAQ</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>研究與洞察：三個人物誌、競品定位圖、車隊管理者訪談</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>設計重點：新手引導四步驟與資訊架構圖</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>介面展示換成實際畫面，統一畫面框尺寸</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>貢獻文案：影像調閱、線上購買、金流串接的企劃與設計，皆已上線</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>更新案例封面</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.1</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12–16</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">洗車中台 Webview 案例</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">放入實際介面設計並依功能分組。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M02-01 洗車中台</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M01 首頁</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>介面展示分為 A 找店（地圖、站點、收藏）與 B 用券（券匣、核銷）</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>B 用券組畫面置中</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #F4F4F0; color: #3E424B">調整</span>
+<span>更換案例封面與導覽列的洗車中台圖示</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>設計重點加入服務架構圖</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+<li style="display: grid; grid-template-columns: 180px 32px 1fr; gap: 0 16px">
+<div style="padding-top: 44px; text-align: right; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600; color: #16181D">v1.0</span>
+<span style="font-size: 14px; color: #6A6E77">2026.11.12</span>
+</div>
+<div style="position: relative; display: flex; justify-content: center">
+<span style="position: absolute; top: 0; bottom: 0; width: 1.5px; background: #D6D6D0"></span>
+<span style="position: relative; margin-top: 54px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 2px solid #C2CEF7; box-shadow: 0 0 0 4px #FAFAF8"></span>
+</div>
+<div style="padding: 32px 0 8px">
+<div style="padding: 28px 32px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECECE7; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4">作品集網站初版</h2>
+
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4E57">建立整體架構與設計系統。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">M01–M04</span>
+
+<span style="font-size: 12px; padding: 3px 10px; border-radius: 6px; background: #F4F4F0; color: #3E424B">設計系統</span>
+
+</div>
+<ul style="margin: 0; padding: 16px 0 0; border-top: 1px solid #ECECE7; list-style: none; display: flex; flex-direction: column; gap: 10px">
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>首頁、作品介紹（兩個案例）、關於我、設計流程</span>
+</li>
+
+<li style="display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; font-size: 15px; color: #16181D">
+<span style="justify-self: start; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: #E0E6FB; color: #1D3A9C">新增</span>
+<span>設計系統：色彩、文字、圖示、基礎與版面元件</span>
+</li>
+
+</ul>
+</div>
+</div>
+</li>
+
+</ol>
+
+<p style="margin: 48px 0 0; padding-left: 228px; font-size: 13px; color: #6A6E77">v1.1–v1.6 為 2026.11.12–11.16 期間的迭代，依主題分組；之後的更新會以實際日期記錄。</p>
+
+</div>
+</div>
+</body>
+</html>
